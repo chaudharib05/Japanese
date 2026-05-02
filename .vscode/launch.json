@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-LearnJapaneseApplication<learn-japanese>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.learnjapanese.LearnJapaneseApplication",
+            "projectName": "learn-japanese",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

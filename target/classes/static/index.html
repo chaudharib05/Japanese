@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Japanese</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page-shell">
+    <header class="hero">
+        <div class="hero-copy">
+            <p class="eyebrow">Learn Japanese</p>
+            <h1>Interactive Japanese courses for every level</h1>
+            <p>From hiragana to business Japanese, explore tailored lessons, animations, quizzes, and live details for every course.</p>
+            <div class="hero-actions">
+                <button class="primary-btn" type="button" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Explore Courses</button>
+                <button class="secondary-btn" type="button" onclick="showWelcomeToast()">See a Preview</button>
+                <button class="secondary-btn" id="loginButton" type="button">Login</button>
+            </div>
+            <div class="hero-highlights">
+                <span class="highlight-pill">9 ready-to-learn course paths</span>
+                <span class="highlight-pill">Beginner, Intermediate, Advanced</span>
+                <span class="highlight-pill">Live course preview & details</span>
+            </div>
+            <div id="loginStatus" class="login-status">Not signed in</div>
+        </div>
+        <div class="hero-image">
+            <div class="card-glow"></div>
+            <div class="card-panel">
+                <span>New course</span>
+                <h2>Everyday Conversation</h2>
+                <p>Speak Japanese with confidence in daily life.</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="courses" class="section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">Courses</p>
+                <h2>Choose your path</h2>
+            </div>
+            <div class="filter-row">
+                <input id="searchInput" type="search" placeholder="Search courses..." aria-label="Search courses">
+                <div class="level-filters">
+                    <button class="filter-btn active" data-level="all">All</button>
+                    <button class="filter-btn" data-level="Beginner">Beginner</button>
+                    <button class="filter-btn" data-level="Intermediate">Intermediate</button>
+                    <button class="filter-btn" data-level="Advanced">Advanced</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="courseGrid" class="course-grid"></div>
+    </section>
+
+    <section class="section details-shell">
+        <div class="details-card" id="courseDetail">
+            <h2>Tap a course to see full details</h2>
+            <p>Every course includes structured lessons, progress guidance, and interactive examples.</p>
+        </div>
+    </section>
+
+    <section class="section info-panel">
+        <div class="info-card">
+            <h3>Why Learn Japanese Here?</h3>
+            <ul>
+                <li>Fast-loading interactive frontend with a modern Japanese learning experience.</li>
+                <li>Structured lessons by skill level and study purpose.</li>
+                <li>Live course details powered by Spring Boot APIs.</li>
+            </ul>
+        </div>
+        <div class="info-card accent-card">
+            <h3>Your Journey</h3>
+            <p>From beginner characters to advanced business Japanese, the app grows with you through every stage.</p>
+        </div>
+    </section>
+    <div id="loginPanel" class="login-panel hidden" aria-hidden="true" role="dialog">
+        <div class="login-card">
+            <h3>Sign in to buy courses</h3>
+            <p>Enter a display name to unlock the purchase experience and access course content.</p>
+            <input id="loginUsername" class="login-input" type="text" placeholder="Enter your name" aria-label="Username">
+            <div class="login-actions">
+                <button id="loginSubmit" class="primary-btn" type="button">Sign in</button>
+                <button id="loginCancel" class="secondary-btn" type="button">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

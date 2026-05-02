@@ -1,0 +1,3 @@
+com\learnjapanese\LearnJapaneseApplication.class
+com\learnjapanese\model\Course.class
+com\learnjapanese\controller\CourseController.class
